@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5e47eab1194f8952b4993736",
+  "owner": "qkhysdcbd",
+  "repo": "page-451406720f50348be003e887",
+  "title": "Beryl",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "451406720f50348be003e887",
+      "a": "Beryl",
+      "b": "2027官方最新地址导航",
+      "entity": "Beryl",
+      "brand": "Beryl",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a3a523e7fe383a9f9e32467a6ce0cc9154952ac628b909f3349d4f345c8c50d2",
+      "content": {
+        "primary_entity": "Beryl",
+        "keyword1": "Beryl",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，Shadowsocks、Clash、Sing-box 等均提供订阅导入方式。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选择与设备匹配的套餐，导入订阅后即可开始使用 Beryl。",
+          "AI_CLOSING_TITLE": "开始配置 Beryl",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，支持按月或按年付费。基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB 流量、5 台设备在线，并针对游戏场景优化；团队版每月 1000GB 流量、20 台设备在线，适合多人协作。客户端覆盖 Windows、macOS、Android、iOS 与路由器，订阅导入后可在多个设备间灵活切换。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个维度定位合适套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备、旗舰版 5 台、团队版 20 台，按日常联网设备数匹配。",
+          "AI_FEATURE_TEXT_2": "轻量用户选 100GB，流媒体与游戏选 300GB，多人共享选 1000GB。",
+          "AI_FEATURE_TEXT_3": "月付适合短期体验，年付方案折合更低，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按设备数量",
+          "AI_FEATURE_TITLE_2": "按流量规模",
+          "AI_FEATURE_TITLE_3": "按订阅周期",
+          "AI_GUIDE_INTRO": "确定套餐、核对设备需求、按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Beryl 提供基础版、旗舰版、团队版三档海外加速订阅，覆盖 Windows、macOS、Android、iOS 与路由器。根据设备数量与流量需求选择套餐，按客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "Beryl 三档套餐适配多设备",
+          "AI_HIGHLIGHT_1": "每月 100GB 起步，年付更省",
+          "AI_HIGHLIGHT_2": "最多 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "主流客户端订阅导入",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，流量与设备数依次提升。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "在基础版、旗舰版与团队版之间，按设备数量与月流量选择合适的一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与在线数量，选择提供对应客户端支持的订阅方案。",
+          "AI_STEP_TEXT_3": "依照所用客户端的订阅导入说明，填入订阅信息完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Beryl 订阅方案",
+          "AI_FAQ_TITLE": "Beryl 常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、付费周期与线路差异。",
+          "AI_FAQ_QUESTION_1": "Beryl 基础版可以几台设备同时用？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，适合手机与平板等少量设备。若需要更多设备同时连接，可升级旗舰版 5 台或团队版 20 台。",
+          "AI_FAQ_QUESTION_2": "订阅链接应该在哪里获取？",
+          "AI_FAQ_ANSWER_2": "完成购买后，账户管理区域会提供订阅链接，也可以联系支持获取。复制链接后，按所选客户端文档中的订阅导入步骤操作即可。",
+          "AI_FAQ_QUESTION_3": "年付比月付划算多少？",
+          "AI_FAQ_ANSWER_3": "年付相当于十个月价格。基础版年付 150 元，旗舰版 350 元，团队版 850 元，比逐月支付节省两个月费用。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线有什么作用？",
+          "AI_FAQ_ANSWER_4": "IPLC 专线为游戏和实时应用优化延迟，减少高峰时段波动。旗舰版还提供全节点原生流媒体解锁，适合对线路质量要求较高的用户。",
+          "AI_FAQ_QUESTION_5": "iOS 设备可以用哪些客户端？",
+          "AI_FAQ_ANSWER_5": "iOS 建议使用 Shadowrocket 或 Stash，从 App Store 安装后导入订阅链接。不同 iOS 版本与客户端版本存在差异，操作时以客户端说明为准。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "czkciir.cn",
+    "host": "czkciir.cn"
+  },
+  "file_hashes": {
+    "index.html": "ce6113ab36ea2458d88d7c8114204dac0c1944ec787b50622382fd6222cd6ddc",
+    "sitemap.xml": "0ccd8739044ac0133696604e5700e6aad0e1685dba4ccc516419d215cbfe3929",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ba00e157784e3c09731e429a8923d63609d8130501fe7fa955e3e7890a1f30c6",
+    "robots.txt": "583e542e58d3a4d7e5565aa60ad30ea9a5590d7c0607c360e6f3adfab5b7e505",
+    "ce4e903dc52eb6fbd0fd49291cec49b7.txt": "37ee4b71e1f39c6fcc8ef2148e9a7d1367d96f298cebb77ebd0aded2b9f8adcc"
+  },
+  "revision": "a0b3148192dfeafeaf816a28adaa4ee2e20c32b1a12cb0c6bc510b6e70d57157"
+}
